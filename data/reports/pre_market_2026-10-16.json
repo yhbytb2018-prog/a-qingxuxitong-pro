@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-10-16",
- "generated_at": "2026-12-02T22:31:51.076Z",
+ "generated_at": "2026-12-04T01:51:48.359Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -136,13 +136,13 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": 0.000062,
+    "chgPct": -0.00063,
     "state": "ok"
    },
    {
     "key": "sox",
     "name": "费城半导体指数",
-    "chgPct": -0.027534,
+    "chgPct": 0.035163,
     "state": "ok"
    }
   ],
@@ -157,18 +157,18 @@
    "executed": true
   },
   "overnight_exposure": {
-   "a50_chgPct": 0.000062,
+   "a50_chgPct": -0.00063,
    "posGap": 0.2,
    "us_close": {
-    "dji": 0.007633999999999999,
-    "spx": 0.000254,
-    "ixic": -0.007176
+    "dji": -0.002298,
+    "spx": 0.00017600000000000002,
+    "ixic": 0.003118
    },
    "cn_overnight": {
-    "hxc": 0.00037400000000000004,
-    "fxi": -0.0029920000000000003
+    "hxc": -0.012464,
+    "fxi": -0.017003
    },
-   "cnh_chgPct": -0.000285
+   "cnh_chgPct": -0.00046499999999999997
   },
   "key_levels": null,
   "events_today": null,
