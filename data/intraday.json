@@ -1,315 +1,83 @@
 {
   "version": 1,
   "kind": "intraday",
-  "tradeDate": "2026-12-04",
-  "capturedAt": "2026-12-04T06:21:21.938Z",
-  "capturedAtBJ": "2026-12-04 14:21",
+  "tradeDate": "2026-12-16",
+  "capturedAt": "2026-12-16T01:34:13.325Z",
+  "capturedAtBJ": "2026-12-16 09:34",
   "phase": "live",
   "caliberNote": "盘中快照：数值为抓取时刻的实时值，未定盘；禁止用于情绪因子/分位/回测（那些一律用收盘口径的 archive.json）。",
   "hot": {
-    "count": 38,
-    "srcDate": "2026-12-04",
+    "count": 9,
+    "srcDate": "2026-12-16",
     "rows": [
       {
-        "code": "000536",
-        "name": "华映科技",
-        "reason": "显示面板+华为概念+诉讼执行和解+福建国资",
+        "code": "600280",
+        "name": "中央商场",
+        "reason": "百货零售+消费扩容提质+中华老字号",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "688656",
-        "name": "浩欧博",
-        "reason": "过敏诊断+脱敏药增长+体外诊断",
+        "code": "003021",
+        "name": "兆威机电",
+        "reason": "灵巧手+人形机器人+微型传动",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "002959",
-        "name": "小熊电器",
-        "reason": "小家电+跨境电商+股份回购",
+        "code": "603400",
+        "name": "华之杰",
+        "reason": "机器人+芯片+液冷+并购重组",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "600895",
-        "name": "张江高科",
-        "reason": "光刻机+上海微电子+集成电路+上海国资",
+        "code": "600719",
+        "name": "大连热电",
+        "reason": "电力+寒潮+热电联产+大连国资",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "002889",
-        "name": "东方嘉盛",
-        "reason": "光刻机保税维修+半导体供应链+智慧仓",
+        "code": "000676",
+        "name": "智度股份",
+        "reason": "数字营销+鲸鸿动能+三季报增长",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "300366",
-        "name": "创意信息",
-        "reason": "华为昇腾+卫星互联网+撤销风险警示",
+        "code": "002133",
+        "name": "广宇集团",
+        "reason": "银发康养+外骨骼机器人+股份回购",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "600839",
-        "name": "四川长虹",
-        "reason": "华为概念+具身智能+国企改革",
+        "code": "002045",
+        "name": "国光电器",
+        "reason": "AI眼镜+股权激励+声学模组",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "002042",
-        "name": "华孚时尚",
-        "reason": "算力租赁+色纺纱+回购注销",
+        "code": "600376",
+        "name": "首开股份",
+        "reason": "公司债融资+房地产开发+间接持股宇树+北京国资",
         "close": null,
         "change_pct": null,
         "huanshou": null
       },
       {
-        "code": "000417",
-        "name": "合百集团",
-        "reason": "百货零售+长鑫科技投资+合肥国资",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600371",
-        "name": "万向德农",
-        "reason": "玉米种子+转基因玉米+关联交易",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002855",
-        "name": "捷荣技术",
-        "reason": "消费电子+精密结构件+折叠屏+华为概念",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603919",
-        "name": "金徽酒",
-        "reason": "白酒+高端产品+省外增长",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002642",
-        "name": "荣联科技",
-        "reason": "华为昇腾+存储设备集采+算力服务+网络安全",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "000628",
-        "name": "高新发展",
-        "reason": "曾筹划收购华鲲振宇+功率半导体+虚拟电厂+成都国资",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600571",
-        "name": "信雅达",
-        "reason": "量子安全+AI金融+金融科技",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "reason": "核聚变+核氢储+乙烯塔交付+甘肃国资",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600180",
-        "name": "*ST瑞茂",
-        "reason": "停牌核查复牌+面值退市博弈+煤炭供应链",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "688709",
-        "name": "成都华微",
-        "reason": "量子科技+特种集成电路+央企",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "reason": "华为算力+算力服务+AI应用",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "000545",
-        "name": "金浦钛业",
-        "reason": "钛白粉+徐州钛白复产",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "000066",
-        "name": "中国长城",
-        "reason": "国产CPU+自主智算+太空算力+服务器电源",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002026",
-        "name": "山东威达",
-        "reason": "机器人+换电站+拟收购航宇九天",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "688081",
-        "name": "兴图新科",
-        "reason": "量子科技+国防视频指挥+华为昇腾",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002298",
-        "name": "中电鑫龙",
-        "reason": "算力基础设施+并购重组+智能输配电",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "605018",
-        "name": "长华集团",
-        "reason": "人形机器人+行星滚柱丝杠+紧固件+汽车零部件",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603377",
-        "name": "ST东时",
-        "reason": "预重整+智能驾培+汽车后市场",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600171",
-        "name": "上海贝岭",
-        "reason": "模拟芯片+光模块AFE+汽车电子",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "reason": "海洋养殖+大健康+董事会换届+“羊”字辈",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "001255",
-        "name": "博菲电气",
-        "reason": "回购+绝缘材料+风电",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "reason": "量子科技+洗衣机新品+国企改革",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "605289",
-        "name": "罗曼股份",
-        "reason": "AI算力+算力设备+液冷",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "reason": "抗量子密码+AI安全+商用密码",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603038",
-        "name": "华立股份",
-        "reason": "量子科技+智慧水务+股份回购",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600198",
-        "name": "大唐电信",
-        "reason": "抗量子芯片+安全芯片+卫星通信+国企",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002268",
-        "name": "电科网安",
-        "reason": "后量子密码+量子数据专线+央企背景",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "000555",
-        "name": "神州信息",
-        "reason": "量子科技+定增过会+银行核心系统+AI应用",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603838",
-        "name": "四通股份",
-        "reason": "光通信+重大资产重组+亏损业务出表",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002226",
-        "name": "江南化工",
-        "reason": "中国特种化工集团+实控人变更+民爆",
+        "code": "601777",
+        "name": "千里科技",
+        "reason": "智能驾驶+机器人+汽车整车",
         "close": null,
         "change_pct": null,
         "huanshou": null
@@ -317,61 +85,37 @@
     ]
   },
   "pools": {
-    "zt": 36,
-    "zb": 27,
-    "dt": 28,
-    "max_lb": 3,
-    "lb2": 11,
+    "zt": 12,
+    "zb": 1,
+    "dt": 16,
+    "max_lb": 4,
+    "lb2": 5,
     "zt_codes": [
-      "000555",
-      "002226",
-      "002268",
-      "603038",
-      "603838",
-      "600198",
-      "603232",
-      "605289",
-      "001255",
-      "000521",
-      "600571",
-      "002086",
-      "600171",
-      "605018",
-      "002298",
-      "688081",
-      "002026",
-      "000066",
-      "600410",
-      "000545",
-      "688709",
-      "603169",
-      "002642",
-      "000628",
-      "603919",
-      "000536",
-      "002855",
-      "688656",
-      "600371",
-      "000417",
-      "002042",
-      "600839",
-      "300366",
-      "002889",
-      "600895",
-      "002959"
+      "600376",
+      "601777",
+      "002045",
+      "002133",
+      "603400",
+      "600719",
+      "600280",
+      "003021",
+      "300508",
+      "000676",
+      "603728",
+      "603337"
     ],
-    "seal_pct": 57.1
+    "seal_pct": 92.3
   },
   "breadth": {
-    "up": 521,
-    "down": 4752,
-    "flat": 24
+    "up": 992,
+    "down": 4135,
+    "flat": 167
   },
   "sourcesFailed": [],
-  "prevCapturedAtBJ": "2026-12-04 11:05",
+  "prevCapturedAtBJ": "2026-12-04 14:21",
   "prevPools": {
-    "zt": 24,
-    "zb": 33,
-    "seal_pct": 42.1
+    "zt": 36,
+    "zb": 27,
+    "seal_pct": 57.1
   }
 }
