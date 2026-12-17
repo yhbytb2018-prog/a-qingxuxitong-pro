@@ -1,121 +1,76 @@
 {
   "version": 1,
   "kind": "intraday",
-  "tradeDate": "2026-12-16",
-  "capturedAt": "2026-12-16T01:34:13.325Z",
-  "capturedAtBJ": "2026-12-16 09:34",
+  "tradeDate": "2026-12-17",
+  "capturedAt": "2026-12-17T06:47:15.164Z",
+  "capturedAtBJ": "2026-12-17 14:47",
   "phase": "live",
   "caliberNote": "盘中快照：数值为抓取时刻的实时值，未定盘；禁止用于情绪因子/分位/回测（那些一律用收盘口径的 archive.json）。",
-  "hot": {
-    "count": 9,
-    "srcDate": "2026-12-16",
-    "rows": [
-      {
-        "code": "600280",
-        "name": "中央商场",
-        "reason": "百货零售+消费扩容提质+中华老字号",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "003021",
-        "name": "兆威机电",
-        "reason": "灵巧手+人形机器人+微型传动",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "603400",
-        "name": "华之杰",
-        "reason": "机器人+芯片+液冷+并购重组",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600719",
-        "name": "大连热电",
-        "reason": "电力+寒潮+热电联产+大连国资",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "000676",
-        "name": "智度股份",
-        "reason": "数字营销+鲸鸿动能+三季报增长",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002133",
-        "name": "广宇集团",
-        "reason": "银发康养+外骨骼机器人+股份回购",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "002045",
-        "name": "国光电器",
-        "reason": "AI眼镜+股权激励+声学模组",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "600376",
-        "name": "首开股份",
-        "reason": "公司债融资+房地产开发+间接持股宇树+北京国资",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      },
-      {
-        "code": "601777",
-        "name": "千里科技",
-        "reason": "智能驾驶+机器人+汽车整车",
-        "close": null,
-        "change_pct": null,
-        "huanshou": null
-      }
-    ]
-  },
+  "hot": null,
   "pools": {
+    "zt": 45,
+    "zb": 28,
+    "dt": 8,
+    "max_lb": 4,
+    "lb2": 8,
+    "zt_codes": [
+      "000586",
+      "601777",
+      "600376",
+      "600877",
+      "300608",
+      "002045",
+      "603758",
+      "603009",
+      "002888",
+      "603266",
+      "603728",
+      "000573",
+      "002881",
+      "300638",
+      "002969",
+      "603578",
+      "920876",
+      "002235",
+      "600654",
+      "002660",
+      "600850",
+      "002467",
+      "002583",
+      "600776",
+      "301602",
+      "001382",
+      "002935",
+      "002268",
+      "603051",
+      "002368",
+      "600468",
+      "000678",
+      "600785",
+      "603169",
+      "002968",
+      "603335",
+      "301210",
+      "600444",
+      "600381",
+      "600201",
+      "002724",
+      "001229",
+      "001317",
+      "002197",
+      "000881"
+    ],
+    "seal_pct": 61.6
+  },
+  "breadth": null,
+  "sourcesFailed": [
+    "hot: getharden 强势股接口连续失败: fetch failed",
+    "breadth: undefined"
+  ],
+  "prevCapturedAtBJ": "2026-12-16 09:34",
+  "prevPools": {
     "zt": 12,
     "zb": 1,
-    "dt": 16,
-    "max_lb": 4,
-    "lb2": 5,
-    "zt_codes": [
-      "600376",
-      "601777",
-      "002045",
-      "002133",
-      "603400",
-      "600719",
-      "600280",
-      "003021",
-      "300508",
-      "000676",
-      "603728",
-      "603337"
-    ],
     "seal_pct": 92.3
-  },
-  "breadth": {
-    "up": 992,
-    "down": 4135,
-    "flat": 167
-  },
-  "sourcesFailed": [],
-  "prevCapturedAtBJ": "2026-12-04 14:21",
-  "prevPools": {
-    "zt": 36,
-    "zb": 27,
-    "seal_pct": 57.1
   }
 }
