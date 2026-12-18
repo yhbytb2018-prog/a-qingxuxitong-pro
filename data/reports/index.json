@@ -17,11 +17,11 @@
    "is_sample": true
   },
   "intraday": {
-   "date": "2026-12-17",
-   "file": "intraday_2026-12-17.json",
+   "date": "2026-12-18",
+   "file": "intraday_2026-12-18.json",
    "is_sample": true
   }
  },
- "generatedAt": "2026-12-17T06:58:08.159Z",
+ "generatedAt": "2026-12-18T06:03:36.762Z",
  "sampleNote": "首屏示例：首次打开页面时显示 2026-09-30 报告（docs/ai_report_module_design.md §3.4）"
 }

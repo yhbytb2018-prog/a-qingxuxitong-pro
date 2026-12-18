@@ -1,76 +1,473 @@
 {
   "version": 1,
   "kind": "intraday",
-  "tradeDate": "2026-12-17",
-  "capturedAt": "2026-12-17T06:47:15.164Z",
-  "capturedAtBJ": "2026-12-17 14:47",
+  "tradeDate": "2026-12-18",
+  "capturedAt": "2026-12-18T06:03:32.477Z",
+  "capturedAtBJ": "2026-12-18 14:03",
   "phase": "live",
   "caliberNote": "盘中快照：数值为抓取时刻的实时值，未定盘；禁止用于情绪因子/分位/回测（那些一律用收盘口径的 archive.json）。",
-  "hot": null,
+  "hot": {
+    "count": 49,
+    "srcDate": "2026-12-18",
+    "rows": [
+      {
+        "code": "603690",
+        "name": "至纯科技",
+        "reason": "半导体设备+湿法清洗+在手订单",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603316",
+        "name": "诚邦股份",
+        "reason": "半导体存储+高端存储布局+出售环保资产",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "300056",
+        "name": "中创环保",
+        "reason": "算力租赁+过滤材料+股权转让",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "600658",
+        "name": "电子城",
+        "reason": "量子科技+空间数智化+北京国资",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "600719",
+        "name": "大连热电",
+        "reason": "电力+寒潮+热电联产+大连国资",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "600396",
+        "name": "华电辽能",
+        "reason": "电力+绿电+央企改革",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "600868",
+        "name": "梅雁吉祥",
+        "reason": "水电+锑银矿+BPO",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002565",
+        "name": "顺灏股份",
+        "reason": "太空算力+商业航天+特种防伪环保纸",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "reason": "算力网+数据安全+国资云+数据要素",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "reason": "后量子密码+数字身份安全+央企",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002609",
+        "name": "捷顺科技",
+        "reason": "生态合作+AI停车+鸿蒙通行",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002258",
+        "name": "利尔化学",
+        "reason": "控股权变更+精草铵膦+草铵膦",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "001317",
+        "name": "三羊马",
+        "reason": "汽车物流+“羊”字辈+三季报扭亏",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002119",
+        "name": "康强电子",
+        "reason": "存储芯片+引线框架满产+半导体封装材料",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002693",
+        "name": "双成药业",
+        "reason": "海南自贸区+药品出海+辅助生殖+受托生产",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002682",
+        "name": "龙洲股份",
+        "reason": "宁德时代换电+排水机器人+沥青物流+龙岩国资",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000572",
+        "name": "海马汽车",
+        "reason": "海南自贸港+氢能汽车+出口基地",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603360",
+        "name": "百傲化学",
+        "reason": "光刻机+半导体设备+混合键合+工业杀菌剂",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000566",
+        "name": "海南海药",
+        "reason": "永续债+创新药+国企",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "300086",
+        "name": "康芝药业",
+        "reason": "儿童药+海南自贸港+控股股东质押",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603843",
+        "name": "*ST正平",
+        "reason": "ST板块+绿色算力+基建工程",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002696",
+        "name": "百洋股份",
+        "reason": "水产加工+鱼粉涨价+青岛国资+“羊”字辈",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002320",
+        "name": "海峡股份",
+        "reason": "海南自贸区+客滚运输+封关红利",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002248",
+        "name": "华东数控",
+        "reason": "工业母机+谐波减速器+半导体设备",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603109",
+        "name": "神驰机电",
+        "reason": "机器人合作+小型发电机+储能",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603578",
+        "name": "三星新材",
+        "reason": "光伏玻璃关停+低温储藏玻璃门体+超卖反弹",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002031",
+        "name": "巨轮智能",
+        "reason": "人形机器人+减速器+轮胎装备",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603163",
+        "name": "圣晖集成",
+        "reason": "洁净室+半导体订单+可转债上市",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "300078",
+        "name": "思创智联",
+        "reason": "物联网+RFID+资产回购",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603668",
+        "name": "天马科技",
+        "reason": "鳗苗配额+鳗鱼全产业链+饲料",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002724",
+        "name": "海洋王",
+        "reason": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "301030",
+        "name": "*ST仕净",
+        "reason": "光伏环保+氨回收+预重整",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002255",
+        "name": "海陆重工",
+        "reason": "可控核聚变+核电设备+余热锅炉",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "reason": "餐饮+资产出售+中华老字号+国企改革",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "605188",
+        "name": "国光连锁",
+        "reason": "零售主业+大消费+商业综合体",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002163",
+        "name": "海南发展",
+        "reason": "海南自贸港+国企改革+BIPV幕墙",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000888",
+        "name": "峨眉山A",
+        "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002617",
+        "name": "露笑科技",
+        "reason": "碳化硅衬底+8英寸销售+人形机器人",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002514",
+        "name": "*ST宝馨",
+        "reason": "人形机器人+司法拍卖流拍+退市风险警示",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000796",
+        "name": "凯撒旅业",
+        "reason": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603069",
+        "name": "海汽集团",
+        "reason": "海南国资+免税重组+道路客运",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000881",
+        "name": "中广核技",
+        "reason": "核电材料+质子治疗+中广核旗下+央企",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000573",
+        "name": "粤宏远A",
+        "reason": "人形机器人+精密传动+股权收购完成+房地产",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002660",
+        "name": "茂硕电源",
+        "reason": "国资无偿划转+机器人电源+LED驱动电源+消费电子",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "000586",
+        "name": "汇源通信",
+        "reason": "光纤概念+电力光缆+在线监测",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002583",
+        "name": "海能达",
+        "reason": "量子科技+应急通信+AI专网+机器人",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002547",
+        "name": "*ST春兴",
+        "reason": "债务豁免+重整投资人+精密结构件",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "reason": "AI智能硬件+端侧AI+股权激励",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      },
+      {
+        "code": "603825",
+        "name": "ST华扬",
+        "reason": "永续债权融资+AI营销+湖南国资",
+        "close": null,
+        "change_pct": null,
+        "huanshou": null
+      }
+    ]
+  },
   "pools": {
+    "zt": 44,
+    "zb": 20,
+    "dt": 10,
+    "max_lb": 3,
+    "lb2": 10,
+    "zt_codes": [
+      "002045",
+      "002583",
+      "002660",
+      "000573",
+      "000586",
+      "000881",
+      "603069",
+      "000796",
+      "002617",
+      "002163",
+      "300078",
+      "000888",
+      "605188",
+      "002255",
+      "000721",
+      "002724",
+      "603668",
+      "603163",
+      "002031",
+      "603109",
+      "603578",
+      "002248",
+      "002696",
+      "002320",
+      "300086",
+      "603360",
+      "000566",
+      "000572",
+      "002682",
+      "002693",
+      "002119",
+      "001317",
+      "002258",
+      "002609",
+      "002017",
+      "002368",
+      "002565",
+      "600868",
+      "600396",
+      "600719",
+      "600658",
+      "300056",
+      "603316",
+      "603690"
+    ],
+    "seal_pct": 68.8
+  },
+  "breadth": {
+    "up": 1562,
+    "down": 3507,
+    "flat": 226
+  },
+  "sourcesFailed": [],
+  "prevCapturedAtBJ": "2026-12-17 14:47",
+  "prevPools": {
     "zt": 45,
     "zb": 28,
-    "dt": 8,
-    "max_lb": 4,
-    "lb2": 8,
-    "zt_codes": [
-      "000586",
-      "601777",
-      "600376",
-      "600877",
-      "300608",
-      "002045",
-      "603758",
-      "603009",
-      "002888",
-      "603266",
-      "603728",
-      "000573",
-      "002881",
-      "300638",
-      "002969",
-      "603578",
-      "920876",
-      "002235",
-      "600654",
-      "002660",
-      "600850",
-      "002467",
-      "002583",
-      "600776",
-      "301602",
-      "001382",
-      "002935",
-      "002268",
-      "603051",
-      "002368",
-      "600468",
-      "000678",
-      "600785",
-      "603169",
-      "002968",
-      "603335",
-      "301210",
-      "600444",
-      "600381",
-      "600201",
-      "002724",
-      "001229",
-      "001317",
-      "002197",
-      "000881"
-    ],
     "seal_pct": 61.6
-  },
-  "breadth": null,
-  "sourcesFailed": [
-    "hot: getharden 强势股接口连续失败: fetch failed",
-    "breadth: undefined"
-  ],
-  "prevCapturedAtBJ": "2026-12-16 09:34",
-  "prevPools": {
-    "zt": 12,
-    "zb": 1,
-    "seal_pct": 92.3
   }
 }
